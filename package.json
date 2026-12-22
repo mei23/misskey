@@ -111,7 +111,7 @@
 		"nprogress": "0.2.0",
 		"oauth": "0.10.2",
 		"os-utils": "0.0.14",
-		"parse5": "6.0.1",
+		"parse5": "8.1.1",
 		"parsimmon": "1.18.1",
 		"postcss": "8.5.28",
 		"postcss-loader": "8.1.1",
